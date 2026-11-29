@@ -9,7 +9,7 @@
   "dependencies": {
     "@types/mocha": "^10.0.9",
     "@types/node": "^26.6.6",
-    "axios": "^1.20.0",
+    "axios": "^1.21.1",
     "chai": "^6.3.0",
     "chai-openapi-response-validator": "^0.14.2",
     "go-git-it": "^5.1.7",
